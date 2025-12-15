@@ -52,7 +52,7 @@ Application.cs ← Main form logic
 
 ## 🖼 Screenshots
 
-![Screenshot Description](./image/README.jpg)
+![Screenshot Description](README.jpg)
 
 ---
 
